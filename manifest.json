@@ -1,0 +1,8 @@
+{
+    "id": "slidepuzzle",
+    "name": "Slide Puzzle",
+    "loadsBackend": false,
+    "entry": "/main.qml",
+    "canHaveMultipleFrontends": false,
+    "supportsScaling": true
+}
